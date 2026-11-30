@@ -9,10 +9,7 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-Gameplay experience:
-The kicks of the pixel cat are very interesting. It's very satisfying to kick the items off the shelves. The list on the top right corner also lets me know what to look for next.
-Bug Found:
-During the Unity trial play, when the countdown reached zero, the cat could no longer be controlled. However, there was no indication on the screen that the round was over, nor was there a retry button. At first, I thought it was a malfunction of the buttons.
+Lexie: I really liked the simple and clean visual design of your game because it made the environment easy to understand and the items easy to find. However, I noticed that the items flew a little too far when I kicked them, so I think slightly reducing the kicking force could improve the gameplay experience. I did not encounter any noticeable bugs during my playtest.
 
 #### Report 2
 Xiangyi Li To: Rainco — https://raincozhang.itch.io/milestone1
