@@ -6,9 +6,10 @@ public class HUD : MonoBehaviour
 {
     [SerializeField] private Transform _checklistParent;
     [SerializeField] private ChecklistItemUI _checklistItemPrefab;
+    [SerializeField] private TMP_Text _timerText;
     // Add member variables for all of the Text you'll need to update.
 
-    private List<ChecklistItemUI> _checklistItems;
+    private List<ChecklistItemUI> _checklistItems = new();
 
     // ------------------------------------------------------------------------
     public void SetRequiredItems (List<GameObject> items)
@@ -17,6 +18,13 @@ public class HUD : MonoBehaviour
         //      create a new ChecklistItemUI GameObject.
         // Set its parent to _checklistParent.
         // Use the correct method in ChecklistItemUI to setup its required item.
+        for (int i = 0; i < items.Count; i++)
+        {
+            GameObject item = items[i];
+            ChecklistItemUI row = Instantiate(_checklistItemPrefab, _checklistParent);
+            row.SetItem(item);
+            _checklistItems.Add(row);
+        }
         
     }
 
@@ -26,6 +34,16 @@ public class HUD : MonoBehaviour
         // Find the ChecklistItem in _checklistItems whose required item is the
         //      'item' input for this method.
         // Tell that item we found it!
+        for (int i = 0; i < _checklistItems.Count; i++)
+        {
+            ChecklistItemUI row = _checklistItems[i];
+
+            if (row._requiredItem == item)
+            {
+                row.FoundItem();
+                return;
+            }
+        }
     }
 
     // ------------------------------------------------------------------------
@@ -37,6 +55,7 @@ public class HUD : MonoBehaviour
     // ------------------------------------------------------------------------
     public void UpdateTimerText (float timeLeft)
     {
-        // Update the timer text.
+        float seconds = Mathf.Max(0f, timeLeft);
+        _timerText.text = seconds.ToString("00.00", System.Globalization.CultureInfo.InvariantCulture);
     }
 }
