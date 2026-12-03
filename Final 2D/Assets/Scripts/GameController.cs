@@ -9,10 +9,10 @@ public class GameController : MonoBehaviour
     [SerializeField] private GameOverUI _gameOverUI;
     [SerializeField] private Player _player;
     [SerializeField] private float _maxTimeSeconds;
-    [SerializeField] private List<GameObject> _requiredItems = new();
     // Add a member variable that's a LIST (or ARRAY) of all of the objects
     //      that the player is required to kick.
     // This variable should be editable from the inspector.
+    [SerializeField] private List<GameObject> _requiredItems= new();
 
     private int _commonPoints;
     private int _uncommonPoints;
@@ -77,6 +77,10 @@ public class GameController : MonoBehaviour
         // Calculate the player's total points.
 
         // Tell the GameOverUI.
+        int finalPoints = _commonPoints+ _uncommonPoints * 2+ _rarePoints * 3;
+
+        _gameOverUI.Activate(
+        _commonPoints, _uncommonPoints, _rarePoints, finalPoints);
     }
 
     // ------------------------------------------------------------------------
@@ -90,15 +94,32 @@ public class GameController : MonoBehaviour
     // ------------------------------------------------------------------------
     // You will need to ADD PARAMETERS to this method to represent the GameObject
     //  kicked and the rarity of that object.
-    public void Kicked(GameObject item)
+    public void Kicked(GameObject item, ItemRarity rarity)
     {
         // Use a switch statement.
         // Based on the rarity of the object kicked, change the number of points
         //      for that rarity category.
         
+        
 
         // Tell the HUD what item was kicked, and how many points we now have.
+        switch (rarity)
+        {
+            case ItemRarity.Common:
+                _commonPoints++;
+                break;
+
+            case ItemRarity.Uncommon:
+                _uncommonPoints++;
+                break;
+
+            case ItemRarity.Rare:
+                _rarePoints++;
+                break;
+        }
+
         _hud.KickedItem(item);
-        
+        _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);
+
     }
 }
