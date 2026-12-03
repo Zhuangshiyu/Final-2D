@@ -16,6 +16,8 @@ public class Kickable : MonoBehaviour
     [SerializeField] private ItemRarity _rarity;
     private bool _wasKicked;
     private GameController _gameController;
+    [SerializeField] private AudioClip _explosionSound;
+    
     
 
     // ------------------------------------------------------------------------
@@ -60,6 +62,12 @@ public class Kickable : MonoBehaviour
         {
             Instantiate(_explosionVfxPrefab, transform.position, Quaternion.identity);
         }
+
+        if (_explosionSound != null)
+        {
+            AudioSource.PlayClipAtPoint(_explosionSound, transform.position);
+        }
+
         Destroy(gameObject);
     }
 }
