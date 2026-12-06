@@ -21,7 +21,12 @@ The cat can get stuck between two platforms that are placed too close together (
 
 ### Milestone 2
 #### Report 1
-TODO.
+To: Rainco — https://raincozhang.itch.io/milestone2
+
+Summary: Each round is only 15 seconds, so the game feels fast and tense the whole time. Movement and jumping felt smooth, kicked items exploded when they hit something, and the Common / Uncommon / Rare counters went up correctly. One suggestion: the items on the top shelves are the hardest to reach, but they are Common, while the items at the bottom are Rare — swapping them would match the difficulty better.
+
+Bugs found:
+- None that I found during my playtest.
 
 #### Report 2
 TODO.
