@@ -10,6 +10,7 @@ In Milestone 2, the problem I encountered was that the rarity count did not disp
 ### Milestone 1
 #### Report 1
 To: Lexie - https://ra9xxx.itch.io/milestone1-31
+
 Overall, the indoor environment design of this game is very rich, and the arrangement of furniture and items has a clear hierarchy. The overall playing experience is good. However, I found a small issue. Players can jump out of the map from the top of the room, and some items can also be kicked out of the room. I suggest adding Room Bounds, which can be used to set collision bodies at the edges of the room to limit players and interactive items within an effective game area, then avoiding item loss or players leaving the map
 
 #### Report 2
@@ -25,6 +26,7 @@ I really enjoyed playing this game. The gameplay experience was smooth, and the 
 
 #### Report 2
 To: Lexie - https://ra9xxx.itch.io/final-milestone2
+
 I think the overall gaming experience of this game is quite good, and the difficulty level is relatively moderate. It's very easy to get started. However, there is one aspect that I find a bit strange. Players can jump onto the bookshelves, but when walking, they can simply pass through the bookshelves. I think if the bookshelves could block the players, it might make the gaming experience more natural. No bug found.
 
 ## Open-Source Assets
