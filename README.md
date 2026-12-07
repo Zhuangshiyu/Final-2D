@@ -9,27 +9,23 @@ In Milestone 2, the problem I encountered was that the rarity count did not disp
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-Lexie: I really liked the simple and clean visual design of your game because it made the environment easy to understand and the items easy to find. However, I noticed that the items flew a little too far when I kicked them, so I think slightly reducing the kicking force could improve the gameplay experience. I did not encounter any noticeable bugs during my playtest.
+To: Lexie - https://ra9xxx.itch.io/milestone1-31
+Overall, the indoor environment design of this game is very rich, and the arrangement of furniture and items has a clear hierarchy. The overall playing experience is good. However, I found a small issue. Players can jump out of the map from the top of the room, and some items can also be kicked out of the room. I suggest adding Room Bounds, which can be used to set collision bodies at the edges of the room to limit players and interactive items within an effective game area, then avoiding item loss or players leaving the map
 
 #### Report 2
-Xiangyi Li To: Rainco — https://raincozhang.itch.io/milestone1
+To: Aria — https://frenchfries666.itch.io/milestone1-2d
 
-Summary: The room theme with the windows and lamp looks nice, and the movement and checklist worked well. The platform layout could be adjusted a little, because some platforms are placed very close to each other.
-
-Bugs found:
-The cat can get stuck between two platforms that are placed too close together (for example, the two platforms in the middle of the screen). The cat's head hits the platform above, so it can't jump or move out easily.
+Overall, this is a purely 2D platform game. The gameplay is smooth and no obvious bugs were found. However, I think the game could benefit from improvements in layer arrangement and collision detection. For instance, the protagonist can directly pass through the sofa. It is recommended to check and add the Box Collider 2D component. At the same time, the layer relationship between the character and the furniture can be appropriately adjusted to make the scene's front and back occlusion effect more natural, enhancing the game's spatial sense and immersion.
 
 ### Milestone 2
 #### Report 1
-To: Rainco — https://raincozhang.itch.io/milestone2
+To: Aria — https://frenchfries666.itch.io/milestone2
 
-Summary: Each round is only 15 seconds, so the game feels fast and tense the whole time. Movement and jumping felt smooth, kicked items exploded when they hit something, and the Common / Uncommon / Rare counters went up correctly. One suggestion: the items on the top shelves are the hardest to reach, but they are Common, while the items at the bottom are Rare — swapping them would match the difficulty better.
-
-Bugs found:
-- None that I found during my playtest.
+I really enjoyed playing this game. The gameplay experience was smooth, and the difficulty was well-balanced, making the game engaging without being too challenging. However, I noticed that some objects in the environment only serve as background decorations, allowing the player to walk directly through them. I would suggest adding Box Collider2D components to some of these objects to prevent the player from passing through them. This could make the environment feel more realistic, improve the interaction between the character and the surroundings, and enhance the overall sense of immersion.
 
 #### Report 2
-TODO.
+To: Lexie - https://ra9xxx.itch.io/final-milestone2
+I think the overall gaming experience of this game is quite good, and the difficulty level is relatively moderate. It's very easy to get started. However, there is one aspect that I find a bit strange. Players can jump onto the bookshelves, but when walking, they can simply pass through the bookshelves. I think if the bookshelves could block the players, it might make the gaming experience more natural. No bug found.
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
